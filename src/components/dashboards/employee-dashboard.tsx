@@ -74,7 +74,7 @@ export function EmployeeDashboard() {
                 <PolarGrid />
                 <PolarAngleAxis dataKey="name" tick={{ fontSize: 10 }} />
                 <PolarRadiusAxis angle={30} domain={[0, 10]} />
-                <Radar name="Score" dataKey="score" stroke="hsl(var(--primary))" fill="hsl(var(--primary))" fillOpacity={0.35} />
+                <Radar name="Score" dataKey="score" stroke="var(--color-primary)" fill="var(--color-primary)" fillOpacity={0.35} />
                 <Tooltip />
               </RadarChart>
             </ResponsiveContainer>
@@ -89,7 +89,7 @@ export function EmployeeDashboard() {
                 <XAxis dataKey="month" />
                 <YAxis domain={[0, 10]} />
                 <Tooltip />
-                <Line type="monotone" dataKey="score" stroke="hsl(var(--primary))" strokeWidth={2} />
+                <Line type="monotone" dataKey="score" stroke="var(--color-primary)" strokeWidth={2} />
               </LineChart>
             </ResponsiveContainer>
           </CardContent>

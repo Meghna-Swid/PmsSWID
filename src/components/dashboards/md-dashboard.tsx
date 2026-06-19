@@ -101,7 +101,7 @@ export function MDDashboard() {
             <BarChart data={deptScores.map(d => ({ name: d.name, score: Number((d.avg ?? 0).toFixed(2)) }))}>
               <CartesianGrid strokeDasharray="3 3" opacity={0.3} />
               <XAxis dataKey="name" /><YAxis domain={[0, 10]} /><Tooltip />
-              <Bar dataKey="score" fill="hsl(var(--primary))" radius={[6, 6, 0, 0]} />
+              <Bar dataKey="score" fill="var(--color-primary)" radius={[6, 6, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </CardContent>

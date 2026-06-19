@@ -140,7 +140,7 @@ function ReviewForm() {
 
           {locked ? (
             <div className="p-3 rounded-md bg-muted text-sm text-muted-foreground">
-              This review was submitted on {new Date(existing!.review.submitted_at).toLocaleDateString()} and is locked.
+              This review was submitted on {existing!.review.submitted_at ? new Date(existing!.review.submitted_at).toLocaleDateString() : "—"} and is locked.
             </div>
           ) : (
             <div className="flex gap-2 pt-2">

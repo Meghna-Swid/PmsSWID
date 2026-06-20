@@ -67,7 +67,7 @@ export function DirectorDashboard() {
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead className="text-xs text-muted-foreground border-b">
-                <tr><th className="text-left py-2">#</th><th className="text-left">Department</th><th className="text-left">Employees</th><th className="text-right">Avg score</th></tr>
+                <tr><th className="text-left py-2">#</th><th className="text-left">Department malay</th><th className="text-left">Employees</th><th className="text-right">Avg score</th></tr>
               </thead>
               <tbody>
                 {deptScores.map((d, i) => (

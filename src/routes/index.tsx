@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
-import { Building2, BarChart3, Users, ShieldCheck } from "lucide-react";
+import { BarChart3, Users, ShieldCheck } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -17,9 +17,9 @@ function Landing() {
     <div className="min-h-screen bg-background">
       <header className="border-b">
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="size-8 rounded-md bg-primary grid place-items-center">
-              <Building2 className="size-4 text-primary-foreground" />
+          <div className="flex items-center gap-3">
+            <div className="size-8 grid place-items-center">
+              <img src="/swid.svg" alt="Company logo" className="h-10 w-10" />
             </div>
             <span className="font-semibold tracking-tight">PMS</span>
           </div>

@@ -62,7 +62,7 @@ export function DirectorDashboard() {
       </Card>
 
       <Card>
-        <CardHeader><CardTitle>Department ranking</CardTitle></CardHeader>
+        <CardHeader><CardTitle>Department Meghna</CardTitle></CardHeader>
         <CardContent>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">

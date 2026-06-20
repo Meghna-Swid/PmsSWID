@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
+import { useTheme } from "@/lib/theme";
 import { BarChart3, Users, ShieldCheck } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -13,13 +14,19 @@ export const Route = createFileRoute("/")({
 });
 
 function Landing() {
+  const { theme } = useTheme();
+
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b">
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="size-8 grid place-items-center">
-              <img src="/swid.svg" alt="Company logo" className="h-10 w-10" />
+              <img
+                src="/logo.svg"
+                alt="Company logo"
+                className="h-10 w-30"
+              />
             </div>
             <span className="font-semibold tracking-tight">PMS</span>
           </div>

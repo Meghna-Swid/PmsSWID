@@ -109,7 +109,7 @@ export function MDDashboard() {
 
       <div className="grid gap-4 lg:grid-cols-2 mb-6">
         <Card>
-          <CardHeader><CardTitle>Department Malay</CardTitle></CardHeader>
+          <CardHeader><CardTitle>Department</CardTitle></CardHeader>
           <CardContent>
             <table className="w-full text-sm">
               <thead className="text-xs text-muted-foreground border-b">
